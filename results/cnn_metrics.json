@@ -1,0 +1,13 @@
+{
+  "model": "cnn",
+  "parameters": 3224166,
+  "best_epoch": 20,
+  "val_accuracy": 0.853148776239802,
+  "val_macro_f1": 0.7430564314173298,
+  "test_images": 10960,
+  "test_accuracy": 0.8552007299270074,
+  "test_macro_f1": 0.7473584570740087,
+  "test_weighted_f1": 0.8448448420351728,
+  "test_errors": 1587,
+  "ms_per_image": 1.839
+}

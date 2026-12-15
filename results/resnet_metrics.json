@@ -1,0 +1,13 @@
+{
+  "model": "resnet",
+  "parameters": 11196006,
+  "best_epoch": 7,
+  "val_accuracy": 0.9925749381244844,
+  "val_macro_f1": 0.989203531446607,
+  "test_images": 10960,
+  "test_accuracy": 0.9922445255474452,
+  "test_macro_f1": 0.989843853558621,
+  "test_weighted_f1": 0.9922229549546796,
+  "test_errors": 85,
+  "ms_per_image": 2.061
+}
